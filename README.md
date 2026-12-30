@@ -44,4 +44,4 @@ We update this page when the app changes. The date at the top shows the latest v
 
 ## Contact
 
-If you have questions about this policy, write to **emre.ft.36@gmail.com**.
+If you have questions about this policy, write to **ktnapps@gmail.com**.
